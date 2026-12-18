@@ -1,0 +1,19 @@
+services:
+  ojas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ojas:latest
+    container_name: ojas
+    ports:
+      - "127.0.0.1:8520:8520"
+    volumes:
+      - ./database:/app/database
+      - ./models:/app/models
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8520/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s

@@ -1,0 +1,12 @@
+.git/
+.venv/
+.vscode/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.ipynb
+*.pdf
+*.docx
+*.pptx
+models_original_sklearn/
+outputs/

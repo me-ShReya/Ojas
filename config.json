@@ -1,0 +1,12 @@
+{
+  "app_name": "Ojas",
+  "app_subtitle": "Machine Failure & Anomaly Prediction System",
+  "version": "1.0.0",
+  "default_model": "Random Forest",
+  "risk_thresholds": {
+    "low_max": 0.3,
+    "medium_max": 0.7
+  },
+  "history_db": "outputs/history.db",
+  "max_history_rows": 5000
+}
